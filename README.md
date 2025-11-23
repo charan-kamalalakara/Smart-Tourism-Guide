@@ -254,3 +254,4 @@ If you encounter any issues:
 - Modify tool behavior in `lib/tourism-tools.ts`
 - Add more agent capabilities as needed
 - Deploy to production for live usage
+"# Smart-Tourism-Guide" 
